@@ -1,0 +1,4 @@
+frutas = ['maçã', 'banana', 'menlancia', 'uva', 'abacaxi', 'laranja']
+frutas_tupla = tuple(frutas)
+
+print(f'As frutas armazenadas na tupla são: {frutas_tupla}')
